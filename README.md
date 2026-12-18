@@ -1,13 +1,17 @@
 <h1 align="center">RA-CFGCache</h1>
 
 <p align="center">
-  <strong>Risk-Aligned Caching for Classifier-Free Guidance</strong><br>
+  <strong>RA-CFGCache: From Branch-Level Criteria to Guided-Risk Control under Classifier-Free Guidance</strong><br>
+  Accepted at <strong>NeurIPS 2026</strong><br>
   Training-free diffusion acceleration under CFG via guided-risk composition and propagation-aware rescaling.
 </p>
 
 <p align="center">
-  <a href="#citation">
-    <img src="https://img.shields.io/badge/Paper-arXiv-b31b1b.svg" alt="Paper">
+  <a href="https://nips.cc/Downloads/2026">
+    <img src="https://img.shields.io/badge/NeurIPS-2026-5B36D1.svg" alt="NeurIPS 2026">
+  </a>
+  <a href="https://arxiv.org/abs/2609.36433">
+    <img src="https://img.shields.io/badge/arXiv-2609.36433-b31b1b.svg" alt="arXiv preprint">
   </a>
   <a href="#license">
     <img src="https://img.shields.io/badge/License-GPL--3.0-blue.svg" alt="License">
@@ -60,7 +64,7 @@ These mismatches suggest that effective cache control under CFG should be aligne
 ## Method at a Glance
 
 <p align="center">
-  <img src="docs/figures/overview.png" alt="RA-CFGCache overview" width="85%">
+  <img src="docs/figures/overview.png" alt="Paper Figure 4: RA-CFGCache overview" width="98%">
 </p>
 
 RA-CFGCache reformulates cache control under CFG as **guided-risk control**:
@@ -312,7 +316,19 @@ We also thank the authors of prior training-free diffusion acceleration and cach
 
 ## Citation
 
-The arXiv link and BibTeX entry will be added here when the preprint is available.
+RA-CFGCache was accepted at NeurIPS 2026. Until the official proceedings record is available, please cite the arXiv preprint:
+
+```bibtex
+@misc{liu2026racfgcache,
+  title         = {{RA-CFGCache: From Branch-Level Criteria to Guided-Risk Control under Classifier-Free Guidance}},
+  author        = {Liu, Yiming and Wan, Ben and Liu, Tongxuan and Wang, Ao and Xiong, Yuqi and Zhang, Fan and Chen, Hui and Ding, Guiguang},
+  year          = {2026},
+  eprint        = {2609.36433},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  url           = {https://arxiv.org/abs/2609.36433}
+}
+```
 
 ## License
 
